@@ -1,0 +1,4 @@
+terraform{
+provider{
+azure "azure provider"{
+region= us-west1}
