@@ -1,4 +1,4 @@
 terraform{
 provider{
-azure "azure provider"{
+aws "azure provider"{
 region= us-west1}
