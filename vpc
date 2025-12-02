@@ -1,0 +1,4 @@
+my vpc{
+  public subnet = "abcd"
+  private subnet = xyz"
+}
